@@ -20,7 +20,8 @@ nav_order: 6
             {% endif %}
             {% for item in news limit: news_limit_page %} 
             <tr>
-                <th scope="row" width="15%">{{ item.date | date: "%b %-d, %Y" }}</th>
+                <th scope="row" style="width: 15%; font-variant-numeric: tabular-nums; white-space: nowrap;"> {{ item.date | date: "%Y-%m-%d" }}
+                </th>
                 <td>
                 {% if item.inline -%} 
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
